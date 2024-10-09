@@ -23,7 +23,7 @@ LINEアカウントのフォローからレコードが作成/更新される。
 | --- | --- | --- | --- |
 | id | string | 230610-112233 | メッセージID。タイムスタンプ。 |
 | managerId | string | mXXXX | 管理者ID。 |
-| position | string | 受給者 | "受給者" or "支給者" |
+| position | string | 受給 | 受給 or 支給 |
 | status | string | 画像処理確認 | 各種ステータス |
 | imageUrl | string | "https://...../messages/YYmmdd-HHMMSS.png" | 画像URL（ファイル名は投稿ID） |
 | isWorkInProgress | boolean | true | 編集中フラグ |
