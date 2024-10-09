@@ -21,11 +21,11 @@ LINEアカウントのフォローからレコードが作成/更新される。
 
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | 230610-112233 | メッセージID。`{タイムスタンプ}`で決定。 |
+| id | string | 230610-112233 | メッセージID。タイムスタンプ。 |
 | managerId | string | mXXXX | 管理者ID。 |
-| position | string | recipient | "recipient" or "provider" |
+| position | string | 受給者 | "受給者" or "支給者" |
 | status | string | 画像処理確認 | 各種ステータス |
-| imageUrl | string | "https://...../messages/YYmmdd-HHMMSS.png" | GCSの画像URL（ファイル名は投稿ID） |
-| isWorkInProgress | boolean | true | 編集中フラグ（） |
+| imageUrl | string | "https://...../messages/YYmmdd-HHMMSS.png" | 画像URL（ファイル名は投稿ID） |
+| isWorkInProgress | boolean | true | 編集中フラグ |
 | createdAt | timestamp | 2023年3月26日　8:48:00 UTC+9 | 作成日付 |
 | publishedAt | timestamp | 2023年3月28日　15:20:00 UTC+9 | 公開日付 |
