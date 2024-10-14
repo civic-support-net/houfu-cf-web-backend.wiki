@@ -29,3 +29,4 @@ LINEアカウントのフォローからレコードが作成/更新される。
 | isWorkInProgress | boolean | true | 編集中フラグ |
 | createdAt | timestamp | 2023年3月26日　8:48:00 UTC+9 | 作成日付 |
 | publishedAt | timestamp | 2023年3月28日　15:20:00 UTC+9 | 公開日付 |
+| canceledAt | timestamp | 2023年3月29日　15:30:00 UTC+9 | 作成日付 |
