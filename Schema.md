@@ -28,5 +28,6 @@ LINEアカウントのフォローからレコードが作成/更新される。
 | imageUrl | string | "https://...../messages/YYmmdd-HHMMSS.png" | 画像URL（ファイル名は投稿ID） |
 | isWorkInProgress | boolean | true | 編集中フラグ |
 | createdAt | timestamp | 2023年3月26日　8:48:00 UTC+9 | 作成日付 |
+| approvedAt | timestamp | 2023年3月29日　15:30:00 UTC+9 | 承認日付 |
+| canceledAt | timestamp | 2023年3月29日　15:30:00 UTC+9 | キャンセル日付 |
 | publishedAt | timestamp | 2023年3月28日　15:20:00 UTC+9 | 公開日付 |
-| canceledAt | timestamp | 2023年3月29日　15:30:00 UTC+9 | 作成日付 |
